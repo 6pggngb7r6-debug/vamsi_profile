@@ -1,0 +1,362 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Vamsi Mosuganti | WordPress Developer in Hyderabad</title>
+<meta name="description" content="Vamsi Mosuganti is a WordPress developer in Hyderabad building fast, SEO-friendly custom themes, plugins and ACF-powered sites.">
+<script>document.documentElement.className+=' js';</script>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700;12..96,800&family=Instrument+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+<style>:root{
+  --paper:#EEF1F6;
+  --ink:#14213D;
+  --muted:#4A5675;
+  --cobalt:#2B4EFF;
+  --white:#fff;
+  --sun:#FFC933;
+  --line:#CBD3E3;
+  --display:"Bricolage Grotesque",system-ui,sans-serif;
+  --body:"Instrument Sans",system-ui,sans-serif;
+  --wrap:1120px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:84px}
+body{margin:0;background:var(--paper);color:var(--ink);font-family:var(--body);font-size:1.0625rem;line-height:1.65;-webkit-font-smoothing:antialiased}
+img{max-width:100%;height:auto;display:block}
+a{color:inherit}
+:focus-visible{outline:3px solid var(--cobalt);outline-offset:3px;border-radius:2px}
+.wrap{max-width:var(--wrap);margin:0 auto;padding:0 24px}
+.skip{position:absolute;left:-999px}
+.skip:focus{left:16px;top:16px;background:var(--ink);color:#fff;padding:8px 14px;z-index:100}
+
+/* Header */
+.site-header{position:sticky;top:0;z-index:50;background:rgba(238,241,246,.92);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+.site-header .wrap{display:flex;align-items:center;justify-content:space-between;height:68px}
+.brand{font-family:var(--display);font-weight:700;font-size:1.2rem;text-decoration:none;letter-spacing:-.01em}
+.nav ul{display:flex;gap:28px;list-style:none;margin:0;padding:0}
+.nav a{text-decoration:none;font-weight:500;padding:6px 0;border-bottom:2px solid transparent}
+.nav a:hover{border-color:var(--cobalt)}
+.nav-toggle{display:none;background:none;border:1px solid var(--ink);border-radius:6px;padding:8px 12px;font:inherit;cursor:pointer;color:var(--ink)}
+
+/* Hero */
+.hero{padding:clamp(64px,12vw,150px) 0 clamp(56px,9vw,110px)}
+.status{display:inline-flex;align-items:center;gap:10px;background:var(--white);border:1px solid var(--line);border-radius:999px;padding:6px 16px 6px 12px;font-size:.95rem;margin-bottom:32px}
+.status::before{content:"";width:10px;height:10px;border-radius:50%;background:#1FA15A;box-shadow:0 0 0 4px rgba(31,161,90,.18)}
+.hero h1{font-family:var(--display);font-weight:800;font-size:clamp(2.8rem,8.4vw,6.6rem);line-height:.98;letter-spacing:-.035em;margin:0 0 32px;max-width:15ch}
+.hero h1 span{background:linear-gradient(transparent 62%,var(--sun) 62%,var(--sun) 92%,transparent 92%)}
+.hero p{max-width:56ch;font-size:1.25rem;color:var(--muted);margin:0 0 40px}
+.btns{display:flex;flex-wrap:wrap;gap:14px}
+.btn{display:inline-block;text-decoration:none;font-weight:600;padding:14px 26px;border-radius:8px;border:2px solid var(--ink);transition:transform .15s,background .15s}
+.btn-primary{background:var(--cobalt);border-color:var(--cobalt);color:#fff}
+.btn-primary:hover{background:var(--ink);border-color:var(--ink)}
+.btn-ghost:hover{background:var(--ink);color:#fff}
+
+/* Sections */
+section{padding:clamp(56px,9vw,112px) 0}
+.sec-head{display:flex;align-items:baseline;justify-content:space-between;gap:24px;flex-wrap:wrap;margin-bottom:48px;border-top:2px solid var(--ink);padding-top:20px}
+.sec-head h2{font-family:var(--display);font-weight:700;font-size:clamp(1.9rem,4vw,2.8rem);letter-spacing:-.025em;line-height:1.1;margin:0}
+.sec-head p{margin:0;color:var(--muted);max-width:40ch}
+
+/* Work */
+.work-list{display:grid;gap:56px}
+.project{display:grid;grid-template-columns:1.15fr 1fr;gap:40px;align-items:center}
+.project:nth-child(even){grid-template-columns:1fr 1.15fr}
+.project:nth-child(even) .shot{order:2}
+.shot{display:block;background:var(--white);border:1px solid var(--line);border-radius:10px;overflow:hidden;aspect-ratio:16/10}
+.shot img{width:100%;height:100%;object-fit:cover}
+.shot.empty{display:grid;place-items:center;background:var(--ink);color:#fff;font-family:var(--display);font-size:2.4rem;font-weight:800}
+.project h3{font-family:var(--display);font-size:1.7rem;line-height:1.15;letter-spacing:-.02em;margin:0 0 12px}
+.project p{margin:0 0 16px;color:var(--muted);max-width:52ch}
+.tags{display:flex;flex-wrap:wrap;gap:8px;list-style:none;margin:0 0 18px;padding:0}
+.tags li{border:1px solid var(--ink);border-radius:999px;padding:2px 12px;font-size:.88rem}
+.visit{font-weight:600;text-decoration-thickness:2px;text-underline-offset:4px;text-decoration-color:var(--cobalt)}
+
+/* About */
+.about{background:var(--ink);color:#fff}
+.about .sec-head{border-color:#fff}
+.about .sec-head p{color:#B9C3DD}
+.about-grid{display:grid;grid-template-columns:1.2fr 1fr;gap:64px}
+.about-text{font-size:1.2rem;max-width:58ch}
+.about-text p{margin:0 0 1.2em}
+.skills{list-style:none;margin:0;padding:0;border-top:1px solid #3A4A75}
+.skills li{padding:14px 0;border-bottom:1px solid #3A4A75;font-weight:500}
+
+/* Contact */
+.contact h2{font-family:var(--display);font-weight:800;font-size:clamp(2.2rem,6vw,4.6rem);line-height:1.02;letter-spacing:-.03em;margin:0 0 28px;max-width:16ch}
+.contact .mail{font-family:var(--display);font-weight:700;font-size:clamp(1.3rem,3.4vw,2.2rem);text-decoration-thickness:3px;text-underline-offset:6px;text-decoration-color:var(--cobalt);word-break:break-all}
+.social{display:flex;gap:24px;list-style:none;padding:0;margin:32px 0 0}
+.social a{font-weight:600}
+.site-footer{padding:28px 0;border-top:1px solid var(--line);color:var(--muted);font-size:.95rem}
+
+@media (max-width:820px){
+  .nav-toggle{display:block}
+  .nav{display:none;position:absolute;top:68px;left:0;right:0;background:var(--paper);border-bottom:1px solid var(--line);padding:12px 24px 20px}
+  .nav.open{display:block}
+  .nav ul{flex-direction:column;gap:6px}
+  .project,.project:nth-child(even),.about-grid{grid-template-columns:1fr}
+  .project:nth-child(even) .shot{order:0}
+  .about-grid{gap:40px}
+}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important}}
+
+/* Results */
+.results{display:grid;grid-template-columns:repeat(4,1fr);gap:32px;margin:0}
+.result{border-top:1px solid var(--line);padding-top:20px}
+.result strong{display:block;font-family:var(--display);font-weight:800;font-size:2.6rem;line-height:1;letter-spacing:-.03em;color:var(--cobalt);margin-bottom:10px}
+.result span{color:var(--muted)}
+
+/* Experience */
+.job{display:grid;grid-template-columns:240px 1fr;gap:40px;padding:32px 0;border-top:1px solid var(--line)}
+.job:first-of-type{border-top:2px solid var(--ink)}
+.job-meta{color:var(--muted);font-size:.98rem}
+.job-meta b{display:block;color:var(--ink);font-weight:600}
+.job h3{font-family:var(--display);font-size:1.5rem;letter-spacing:-.02em;line-height:1.2;margin:0 0 4px}
+.job .co{margin:0 0 16px;font-weight:600;color:var(--cobalt)}
+.job ul{margin:0;padding-left:1.15em;max-width:68ch}
+.job li{margin-bottom:8px}
+
+/* Capabilities */
+.caps{display:grid;grid-template-columns:repeat(2,1fr);gap:0 48px}
+.cap{padding:22px 0;border-top:1px solid var(--line)}
+.cap h3{font-family:var(--display);font-size:1.25rem;letter-spacing:-.015em;margin:0 0 6px}
+.cap p{margin:0;color:var(--muted);max-width:46ch}
+
+/* About extras */
+.about-text h3{font-family:var(--display);font-size:1.1rem;margin:1.6em 0 6px;color:#fff}
+.about-text .fact{margin:0;color:#B9C3DD;font-size:1.05rem}
+.loc{margin:18px 0 0;color:var(--muted)}
+
+@media (max-width:820px){
+  .results{grid-template-columns:repeat(2,1fr);gap:24px}
+  .job{grid-template-columns:1fr;gap:12px}
+  .caps{grid-template-columns:1fr}
+}
+
+/* ---------- Hero with portrait ---------- */
+.hero-grid{display:grid;grid-template-columns:1.25fr .75fr;gap:56px;align-items:center}
+.hero h1{font-size:clamp(2.5rem,6.2vw,5.2rem);max-width:14ch}
+.portrait{position:relative;width:100%;max-width:400px;aspect-ratio:1;margin-left:auto;transition:transform .2s ease-out}
+.portrait::before{content:"";position:absolute;inset:0;border-radius:50%;background:var(--sun);transform:translate(7%,7%)}
+.portrait::after{content:"";position:absolute;inset:-14px;border-radius:50%;border:2px dashed var(--cobalt);opacity:.55;animation:spin 40s linear infinite}
+.portrait img{position:relative;z-index:1;width:100%;height:100%;object-fit:cover;border-radius:50%;border:6px solid var(--white);background:var(--ink)}
+@keyframes spin{to{transform:rotate(360deg)}}
+
+/* ---------- Cards ---------- */
+.result,.cap,.job{background:var(--white);border:1px solid var(--line);border-radius:14px;padding:24px}
+.job:first-of-type{border-top:1px solid var(--line)}
+.job{margin-bottom:20px}
+.caps{gap:20px}
+.result strong{font-size:2.4rem}
+.result,.cap,.job,.project,.form-card{transition:transform .5s cubic-bezier(.2,.8,.2,1),box-shadow .3s,border-color .3s,opacity .6s}
+.result:hover,.cap:hover,.job:hover{border-color:var(--cobalt);box-shadow:0 18px 40px -18px rgba(43,78,255,.35)}
+.tilting{transition:transform .08s linear,box-shadow .3s,border-color .3s!important;will-change:transform}
+
+/* ---------- Scroll reveal (only when JS is on) ---------- */
+.js .reveal{opacity:0;transform:translateY(22px)}
+.js .reveal.in{opacity:1;transform:none}
+
+/* ---------- Cursor follower ---------- */
+.cursor-ring{position:fixed;left:0;top:0;width:38px;height:38px;margin:-19px 0 0 -19px;border:2px solid var(--cobalt);border-radius:50%;pointer-events:none;z-index:200;opacity:0;transition:width .25s,height .25s,margin .25s,background .25s,opacity .3s}
+.cursor-ring.on{opacity:.85}
+.cursor-ring.big{width:64px;height:64px;margin:-32px 0 0 -32px;background:rgba(43,78,255,.12)}
+.cursor-dot{position:fixed;left:0;top:0;width:8px;height:8px;margin:-4px 0 0 -4px;background:var(--cobalt);border-radius:50%;pointer-events:none;z-index:200;opacity:0}
+.cursor-dot.on{opacity:1}
+.btn{will-change:transform}
+
+/* ---------- Quote form ---------- */
+.contact-grid{display:grid;grid-template-columns:.9fr 1.1fr;gap:56px;align-items:start}
+.contact h2{font-size:clamp(2rem,4.6vw,3.6rem);max-width:12ch}
+.contact .lead{color:var(--muted);max-width:40ch;margin:0 0 28px}
+.contact .mail{font-size:clamp(1.05rem,2.2vw,1.5rem)}
+.form-card{background:var(--white);border:1px solid var(--line);border-radius:16px;padding:32px}
+.form-grid{display:grid;grid-template-columns:1fr 1fr;gap:18px}
+.field{display:flex;flex-direction:column;gap:6px}
+.field.full{grid-column:1/-1}
+.field label{font-weight:600;font-size:.95rem}
+.field input,.field select,.field textarea{font:inherit;color:var(--ink);background:var(--paper);border:1.5px solid var(--line);border-radius:8px;padding:12px 14px;width:100%;transition:border-color .2s,box-shadow .2s,background .2s}
+.field textarea{min-height:130px;resize:vertical}
+.field input:focus,.field select:focus,.field textarea:focus{outline:none;border-color:var(--cobalt);background:#fff;box-shadow:0 0 0 4px rgba(43,78,255,.14)}
+.field .err{display:none;color:#B3261E;font-size:.88rem}
+.field.bad input,.field.bad select,.field.bad textarea{border-color:#B3261E}
+.field.bad .err{display:block}
+.form-actions{display:flex;flex-direction:column;gap:14px;align-items:flex-start;margin-top:22px}
+.form-actions .btn{cursor:pointer;font:inherit;font-weight:600}
+.form-note{margin:0;color:var(--muted);font-size:.92rem;max-width:52ch}
+.form-done{display:none;margin-top:16px;padding:14px 16px;border-radius:8px;background:#E6F6EC;border:1px solid #9BD6B0}
+.form-done.show{display:block}
+
+@media (max-width:820px){
+  .hero-grid,.contact-grid{grid-template-columns:1fr;gap:36px}
+  .portrait{max-width:240px;margin:0;order:-1}
+  .form-grid{grid-template-columns:1fr}
+  .form-card{padding:22px}
+}
+@media (prefers-reduced-motion:reduce){
+  .portrait::after{animation:none}
+  .js .reveal{opacity:1;transform:none}
+}</style></head><body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="site-header"><div class="wrap"><a class="brand" href="#top">Vamsi Mosuganti</a>
+<button class="nav-toggle" aria-expanded="false" aria-controls="site-nav">Menu</button>
+<nav class="nav" id="site-nav" aria-label="Main"><ul><li><a href="#experience">Experience</a></li><li><a href="#services">Services</a></li><li><a href="#about">Skills</a></li><li><a href="#contact">Get a quote</a></li></ul></nav></div></header>
+<main id="main">
+<section class="hero" id="top"><div class="wrap hero-grid"><div><div class="status">Available for new projects</div>
+<h1>WordPress developer building fast, SEO-friendly custom sites.</h1>
+<p>I'm Vamsi Mosuganti, a WordPress developer in Hyderabad with 3 years of experience in custom themes, plugins and ACF-powered admin screens, with a focus on page speed and search visibility.</p>
+<div class="btns"><a class="btn btn-primary" href="#contact">Get a quote</a><a class="btn btn-ghost" href="#experience">See my experience</a></div></div>
+<div class="portrait"><img src="vamsi.jpg" alt="Portrait of Vamsi Mosuganti" width="720" height="720"></div></div></section>
+<section id="results" style="padding-top:0"><div class="wrap"><dl class="results"><div class="result reveal" data-tilt data-d="0"><strong>40%</strong><span>shorter page load times through performance work</span></div><div class="result reveal" data-tilt data-d="80"><strong>50%</strong><span>more mobile traffic within four months of a responsive redesign</span></div><div class="result reveal" data-tilt data-d="160"><strong>20%</strong><span>faster project delivery after adopting Agile</span></div><div class="result reveal" data-tilt data-d="240"><strong>Higher</strong><span>user retention from iterating on feedback</span></div></dl></div></section>
+<section id="experience"><div class="wrap"><div class="sec-head"><h2>Experience</h2><p>Where I've worked and what I delivered.</p></div><article class="job reveal" data-tilt><div class="job-meta"><b>Apr 2026 to Jun 2026</b>Remote</div><div><h3>Senior Web Developer</h3><p class="co">Flickin Labs</p><ul><li>Cut website load times by 40% through performance optimisation.</li><li>Rebuilt layouts responsively, raising mobile traffic by 50%.</li><li>Ran code reviews and developed custom plugins to extend site functionality.</li><li>Worked in Agile sprints, which sped up delivery by 20%.</li></ul></div></article><article class="job reveal" data-tilt><div class="job-meta"><b>Jun 2023 to Mar 2026</b>Madhapur, Hyderabad</div><div><h3>Junior WordPress Developer</h3><p class="co">Quadonoe Technologies</p><ul><li>Built custom themes from scratch with PHP, HTML5, CSS3, JavaScript and jQuery.</li><li>Used ACF so clients could manage their own content from simple admin screens.</li><li>Created custom post types, taxonomies, page templates, archives and content loops.</li><li>Wrote PHP forms with validation, sanitisation, file uploads, email and AJAX submission.</li><li>Connected forms to CRM platforms, email marketing tools and other third-party APIs.</li><li>Secured forms with input validation, output escaping, CSRF protection and spam prevention.</li><li>Improved speed with asset loading, image optimisation and caching, and worked with designers and QA on cross-browser delivery.</li></ul></div></article></div></section>
+<section id="services"><div class="wrap"><div class="sec-head"><h2>What I build</h2><p>The work I can take on for you.</p></div><div class="caps"><div class="cap reveal" data-tilt data-d="0"><h3>Custom themes</h3><p>Built from scratch to match a design, with clean templates and reusable components.</p></div><div class="cap reveal" data-tilt data-d="70"><h3>Custom plugins</h3><p>Functionality that lives outside the theme so it survives a redesign.</p></div><div class="cap reveal" data-tilt data-d="140"><h3>Editable content with ACF</h3><p>Admin screens that let clients update their own pages safely.</p></div><div class="cap reveal" data-tilt data-d="210"><h3>Forms and integrations</h3><p>Secure forms that send data to CRMs, email tools and other APIs.</p></div><div class="cap reveal" data-tilt data-d="280"><h3>Performance</h3><p>Lighter assets, optimised images and caching for faster pages.</p></div><div class="cap reveal" data-tilt data-d="350"><h3>SEO-friendly builds</h3><p>Semantic markup and fast, responsive pages that search engines can read.</p></div></div></div></section>
+<section class="about" id="about"><div class="wrap"><div class="sec-head"><h2>About and skills</h2><p>How I work and the tools I use.</p></div>
+<div class="about-grid"><div class="about-text"><p>I build WordPress sites from scratch with PHP, HTML5, CSS3, JavaScript and jQuery, following WordPress coding standards. I like clean, reusable code and pages that load quickly on any device.</p><p>I work well with designers, QA engineers and stakeholders, and I keep projects maintainable after launch.</p>
+<h3>Education</h3><p class="fact">Bachelor of Computers, SVKP &amp; Dr. KS Raju Arts &amp; Science College (A)</p>
+<h3>Languages</h3><p class="fact">English and Telugu, both native</p></div><ul class="skills"><li>WordPress</li><li>PHP</li><li>Theme development</li><li>Plugin development</li><li>Advanced Custom Fields (ACF)</li><li>SEO</li><li>JavaScript, jQuery and AJAX</li><li>HTML and CSS</li><li>Responsive design</li><li>MySQL</li><li>Python</li></ul></div></div></section>
+<section class="contact" id="contact"><div class="wrap contact-grid"><div><h2>Get a quote for your website</h2>
+<p class="lead">Tell me what you need and when you need it. I'll reply with a plan and a price.</p>
+<a class="mail" href="mailto:vamsimosuganti6@gmail.com">vamsimosuganti6@gmail.com</a>
+<p class="loc">Based in Hyderabad, India. Open to remote work.</p>
+<ul class="social"><li><a href="https://github.com/6pggngb7r6-debug" target="_blank" rel="noopener">GitHub</a></li></ul></div>
+<div class="form-card reveal"><form id="quote-form" novalidate data-whatsapp="919121330368">
+<div class="form-grid">
+<div class="field"><label for="q-name">Your name</label><input id="q-name" name="name" type="text" autocomplete="name"><span class="err">Enter your name.</span></div>
+<div class="field"><label for="q-email">Email</label><input id="q-email" name="email" type="email" autocomplete="email"><span class="err">Enter a valid email address.</span></div>
+<div class="field"><label for="q-phone">Contact number</label><input id="q-phone" name="phone" type="tel" autocomplete="tel"><span class="err">Enter a valid phone number.</span></div>
+<div class="field"><label for="q-type">Type of website</label><select id="q-type" name="type"><option value="">Choose one</option><option>Business website</option><option>Portfolio</option><option>Online store (WooCommerce)</option><option>Blog or news site</option><option>Landing page</option><option>Custom plugin or feature</option><option>Redesign or speed fix</option><option>Other</option></select><span class="err">Choose a website type.</span></div>
+<div class="field full"><label for="q-deadline">When do you need it finished?</label><select id="q-deadline" name="deadline"><option value="">Choose a deadline</option><option>Within 1 week</option><option>Within 2 weeks</option><option>Within 1 month</option><option>2 to 3 months</option><option>Flexible</option></select><span class="err">Choose a deadline.</span></div>
+<div class="field full"><label for="q-brief">Website brief</label><textarea id="q-brief" name="brief" placeholder="What is the site for, which pages or features do you need, and any sites you like?"></textarea><span class="err">Add a short brief.</span></div>
+</div>
+<div class="form-actions"><button class="btn btn-primary" type="submit">Send enquiry on WhatsApp</button><p class="form-note">This opens WhatsApp with your details filled in. Press send there to deliver your enquiry.</p></div>
+<div class="form-done" id="form-done" role="status">WhatsApp should be opening. If it didn't, <a id="wa-link" href="#" target="_blank" rel="noopener">open the message here</a>.</div>
+</form></div></div></section>
+</main>
+<footer class="site-footer"><div class="wrap">&copy; 2026 Vamsi Mosuganti</div></footer>
+<script>(function () {
+  var doc = document.documentElement;
+  var reduce = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  var fine = window.matchMedia('(hover: hover) and (pointer: fine)').matches;
+
+  /* Mobile nav */
+  var t = document.querySelector('.nav-toggle'), n = document.getElementById('site-nav');
+  if (t && n) {
+    t.addEventListener('click', function () {
+      var o = n.classList.toggle('open');
+      t.setAttribute('aria-expanded', o ? 'true' : 'false');
+    });
+    n.addEventListener('click', function (e) {
+      if (e.target.tagName === 'A') { n.classList.remove('open'); t.setAttribute('aria-expanded', 'false'); }
+    });
+  }
+
+  /* Scroll reveal */
+  var items = document.querySelectorAll('.reveal');
+  if ('IntersectionObserver' in window && !reduce) {
+    var io = new IntersectionObserver(function (entries) {
+      entries.forEach(function (e) {
+        if (e.isIntersecting) { e.target.classList.add('in'); io.unobserve(e.target); }
+      });
+    }, { threshold: 0.12 });
+    items.forEach(function (el, i) {
+      el.style.transitionDelay = (el.getAttribute('data-d') || 0) + 'ms';
+      io.observe(el);
+    });
+  } else {
+    items.forEach(function (el) { el.classList.add('in'); });
+  }
+
+  if (fine && !reduce) {
+    /* Card tilt */
+    document.querySelectorAll('[data-tilt]').forEach(function (card) {
+      card.addEventListener('mousemove', function (e) {
+        var r = card.getBoundingClientRect();
+        var x = (e.clientX - r.left) / r.width - 0.5;
+        var y = (e.clientY - r.top) / r.height - 0.5;
+        card.classList.add('tilting');
+        card.style.transitionDelay = '0ms';
+        card.style.transform = 'perspective(900px) rotateX(' + (-y * 6).toFixed(2) + 'deg) rotateY(' + (x * 6).toFixed(2) + 'deg) translateY(-4px)';
+      });
+      card.addEventListener('mouseleave', function () {
+        card.classList.remove('tilting');
+        card.style.transform = '';
+      });
+    });
+
+    /* Magnetic buttons */
+    document.querySelectorAll('.btn').forEach(function (b) {
+      b.addEventListener('mousemove', function (e) {
+        var r = b.getBoundingClientRect();
+        b.style.transform = 'translate(' + ((e.clientX - r.left - r.width / 2) * 0.18).toFixed(1) + 'px,' + ((e.clientY - r.top - r.height / 2) * 0.25).toFixed(1) + 'px)';
+      });
+      b.addEventListener('mouseleave', function () { b.style.transform = ''; });
+    });
+
+    /* Cursor follower */
+    var ring = document.createElement('div'); ring.className = 'cursor-ring';
+    var dot = document.createElement('div'); dot.className = 'cursor-dot';
+    document.body.appendChild(ring); document.body.appendChild(dot);
+    var mx = 0, my = 0, rx = 0, ry = 0;
+    window.addEventListener('mousemove', function (e) {
+      mx = e.clientX; my = e.clientY;
+      dot.style.transform = 'translate(' + mx + 'px,' + my + 'px)';
+      ring.classList.add('on'); dot.classList.add('on');
+    });
+    document.addEventListener('mouseleave', function () { ring.classList.remove('on'); dot.classList.remove('on'); });
+    (function loop() {
+      rx += (mx - rx) * 0.16; ry += (my - ry) * 0.16;
+      ring.style.transform = 'translate(' + rx.toFixed(1) + 'px,' + ry.toFixed(1) + 'px)';
+      requestAnimationFrame(loop);
+    })();
+    document.querySelectorAll('a,button,input,select,textarea,[data-tilt]').forEach(function (el) {
+      el.addEventListener('mouseenter', function () { ring.classList.add('big'); });
+      el.addEventListener('mouseleave', function () { ring.classList.remove('big'); });
+    });
+
+    /* Portrait parallax */
+    var pt = document.querySelector('.portrait');
+    if (pt) {
+      window.addEventListener('mousemove', function (e) {
+        var x = (e.clientX / window.innerWidth - 0.5) * 14;
+        var y = (e.clientY / window.innerHeight - 0.5) * 14;
+        pt.style.transform = 'translate(' + x.toFixed(1) + 'px,' + y.toFixed(1) + 'px)';
+      });
+    }
+  }
+
+  /* Quote form -> WhatsApp */
+  var form = document.getElementById('quote-form');
+  if (form) {
+    var done = document.getElementById('form-done');
+    var link = document.getElementById('wa-link');
+    form.addEventListener('submit', function (e) {
+      e.preventDefault();
+      var ok = true;
+      form.querySelectorAll('.field').forEach(function (f) {
+        var inp = f.querySelector('input,select,textarea');
+        if (!inp) return;
+        var v = inp.value.trim(), bad = !v;
+        if (!bad && inp.type === 'email') bad = !/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(v);
+        if (!bad && inp.name === 'phone') bad = v.replace(/\D/g, '').length < 8;
+        f.classList.toggle('bad', bad);
+        if (bad) ok = false;
+      });
+      if (!ok) { var first = form.querySelector('.bad input,.bad select,.bad textarea'); if (first) first.focus(); return; }
+      var d = new FormData(form);
+      var msg = 'New website enquiry\n\n' +
+        'Name: ' + d.get('name').trim() + '\n' +
+        'Email: ' + d.get('email').trim() + '\n' +
+        'Contact number: ' + d.get('phone').trim() + '\n' +
+        'Website type: ' + d.get('type') + '\n' +
+        'Deadline: ' + d.get('deadline') + '\n\n' +
+        'Brief:\n' + d.get('brief').trim();
+      var num = (form.getAttribute('data-whatsapp') || '').replace(/\D/g, '');
+      var url = 'https://wa.me/' + num + '?text=' + encodeURIComponent(msg);
+      if (link) link.href = url;
+      if (done) done.classList.add('show');
+      window.open(url, '_blank', 'noopener');
+    });
+    form.addEventListener('input', function (e) {
+      var f = e.target.closest('.field'); if (f) f.classList.remove('bad');
+    });
+  }
+
+  
+})();
+</script>
+</body></html>
